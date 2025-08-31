@@ -9,6 +9,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 @Controller
 public class HelloSpringBootWebController {
 
+    // 変更確認
     @RequestMapping(value="/", method=RequestMethod.GET)
     public String index() {
         return "index";
